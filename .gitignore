@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw datasets
+data/
+raw_data/
+studentInfo.csv
+studentRegistration.csv
+studentAssessment.csv
+studentVle.csv
+assessments.csv
+courses.csv
+vle.csv
+
+# Compressed datasets
+*.zip
+
+# Trained models
+*.pkl
+*.joblib
+
+# Temporary files
+*.tmp
+*.log
