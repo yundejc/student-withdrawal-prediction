@@ -1,7 +1,0 @@
-﻿Feature,Matching_Rows,Mismatch_Rows,Match_Rate_pct,Max_Absolute_Difference
-Total clicks,27230,0,100.0,0.0
-Active days,27230,0,100.0,0.0
-Clicks per active day,27230,0,100.0,0.0
-Engagement change,27230,0,100.0,0.0
-Weekly STD (ddof=1),1170,26060,4.296731546088873,281.79188225933194
-Weekly STD (ddof=0),27230,0,100.0,0.0
