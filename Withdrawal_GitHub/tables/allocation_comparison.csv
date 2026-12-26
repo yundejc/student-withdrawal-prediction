@@ -1,0 +1,4 @@
+﻿Strategy,Selected,Capacity (%),Identified_Withdrawals,Selected_Non_Withdrawals,Precision@K (%),Recall@K (%),Lift@K,Additional_Identified,Contacts_Per_Case,Unique_Students,Courses_Covered
+Random (Expected),901,10.0,168.0,733.0,18.64594894561598,10.0,1.0,0.0,5.363095238095238,,
+Global Top 10%,901,10.0,337.0,564.0,37.40288568257492,20.05952380952381,2.005952380952381,169.0,2.6735905044510386,879.0,6.0
+Course Top 10%,901,10.0,316.0,585.0,35.07214206437292,18.80952380952381,1.8809523809523812,148.0,2.8512658227848102,869.0,7.0
