@@ -2,7 +2,7 @@
 
 **Early course withdrawal, educational equity and the allocation of limited support in online learning**
 
-[Read the four-page study](reports/Withdrawal_Study.pdf) · [Portfolio brief](reports/MSEDS_Portfolio.pdf) · [Python notebook](analysis.ipynb) · [Review notes](REVIEW.md)
+[Read the four-page study](reports/Withdrawal_Study.pdf) · [Portfolio brief](reports/MSEDS_Portfolio.pdf) · [Python notebook](analysis.ipynb) · [Limitations](REVIEW.md)
 
 A university can contact 866 of 8,663 students. Should it rank everyone together, or set aside some places within each course? This retrospective OULAD analysis separates the quality of the score from the consequences of the selection rule.
 
